@@ -90,7 +90,7 @@ footer {
 </header>
 <main>
   <h1>Privacy Policy</h1>
-  <p class="meta">Effective 13 November 2026</p>
+  <p class="meta">Effective 25 November 2026</p>
   <h2>Who we are</h2>
   <p>Pixroam is an iOS app that sells prepaid travel eSIM data plans. It is operated by YIH-HSUAN WANG, an independent developer in Taiwan ("we", "us", "Pixroam").</p>
   <p>This policy explains exactly what we collect, why we collect it, who we hand it to, and how to get it deleted. It covers the Pixroam iOS app and the ordering, payment and eSIM-delivery system behind it.</p>
@@ -110,11 +110,11 @@ footer {
     <li>No ads inside the app. Pixroam shows no advertising and contains no ad networks.</li>
     <li>No third-party analytics or crash-tracking SDKs. The only third-party advertising SDK is Meta's, which we use to measure our own ads (see "App and purchase events" above); like most SDKs, it can also send Meta reports of its own crashes.</li>
     <li>No tracking of you across other companies' apps or websites unless you allow it. The app asks once, through iOS's App Tracking Transparency prompt, and it works the same if you say no.</li>
-    <li>No location data reaches us. If you turn on the trip calendar or the map, your location is used only on your iPhone to draw your trip trail and light up your pixel map, and it is never sent to us (see "Your trip trail" and "Your pixel map" below).</li>
+    <li>No location data reaches us. If you turn on the trip calendar or the map, your location is used only on your iPhone to draw your trip trail and light up your pixel map, and it is never sent to us (see "Your trip trail" and "Your pixel map" below). The one exception is the weather page: if you turn on "My location" there, your approximate location goes from your iPhone to Apple's weather service, still not to us (see "Weather" below).</li>
     <li>No access to your contacts, camera, microphone, calendar or health data.</li>
     <li>No reading of your photos. Pixroam never reads your photos. It only adds a trip postcard to your library when you choose to save one, and for that iOS gives it add-only access.</li>
     <li>No passwords. There are none to collect: Sign in with Apple is the only way in.</li>
-    <li>No card numbers. See "Payments" below; they never reach us.</li>
+    <li>No card numbers. You pay on Lemon Squeezy's checkout page, so card numbers never reach us (see "Who we share it with" below).</li>
     <li>No content of your internet traffic. We cannot see the sites you visit, the apps you use or the messages you send over the eSIM.</li>
     <li>We never sell or rent your personal data. There is no circumstance in which we would.</li>
   </ul>
@@ -131,6 +131,10 @@ footer {
   <p>Trip postcards. When you save a postcard, iOS asks you to let Pixroam add photos, which lets it add to your library but not see it. Pixroam never reads your photos, and a postcard carries no location data, whether you save it or share it.</p>
   <p>Offline maps. The street and city layers of a country's map come in map files that the app downloads over Wi-Fi from our storage provider, Supabase, when you have a Pixroam plan for that country or open its map. That request shows Supabase your IP address and which country's map you are downloading, but never your location. The files hold no personal data. They stay on your iPhone, shared by every account on it and left out of backups, until you delete them in Map &amp; privacy or delete the app.</p>
   <p>Map data. The street and city maps are made from OpenStreetMap data, © OpenStreetMap contributors, used under the Open Database License (ODbL) 1.0 (see https://www.openstreetmap.org/copyright). Pixroam's offline map files are a derivative database of that data, and we offer them to anyone under the same licence at https://nkxxhmhtstjrctkjjdtp.supabase.co/storage/v1/object/public/pixel-maps/index.json. The world map comes from Natural Earth, which is in the public domain. These credits are also listed in Map &amp; privacy.</p>
+  <h2>Weather</h2>
+  <p>The weather page shows the weather for three kinds of place: "My location", the main city of the country of each eSIM you bought (added automatically), and up to 5 cities you add by searching. "My location" is used only after you turn it on once on the weather page, even if iOS already lets Pixroam use your location for the map.</p>
+  <p>To show the weather, your iPhone sends coordinates straight to Apple's weather service (WeatherKit): the coordinates of the eSIM cities and of the cities you added, and your approximate location, but only after you turn on "My location". To name "My location", your iPhone asks Apple to look up the name of the place. When you search for a city, what you type is sent to Apple Maps to find it.</p>
+  <p>None of this goes to Pixroam, our servers or our service providers: we cannot see it, and Apple's privacy policy governs those steps. The weather is kept in a cache on your iPhone (up to 12 places), and your list of places is stored only on your iPhone.</p>
   <h2>Why we use your data</h2>
   <ul>
     <li>To create and secure your account and sign you in (the email address Apple passes us, real or relayed).</li>
@@ -150,7 +154,7 @@ footer {
     <li>Supabase — our database, authentication and backend hosting. It holds your email address, your orders and your eSIM credentials. Hosted in Sydney, Australia (ap-southeast-2). It also stores the offline map files the app downloads; that request shows it your IP address and which country's map, never your location.</li>
     <li>Lemon Squeezy — our payment provider and Merchant of Record. Checkout happens on a Lemon Squeezy web page outside the app. They receive your email and the order details and collect your payment details directly. We receive back only the outcome (paid, failed, refunded) and a transaction reference. We never see or store your card number.</li>
     <li>eSIM Access — our eSIM supplier. To issue your eSIM we send them the plan identifier and the order reference. They return the eSIM credentials, the QR code image and the usage data the app shows you. The QR code image is hosted by the supplier.</li>
-    <li>Apple — Apple performs the sign-in and passes us your email address, which is Apple's private relay address if you chose "Hide My Email". Apple's own privacy policy governs that step. If you allow notifications, Apple's push service also delivers our data-usage alerts to your device: it receives the device token and the alert itself (which eSIM is running low). If you turn on snap to roads in the trip calendar, Apple Maps receives a few points of your trail straight from your iPhone (and, to name places on the pixel map, its latest point); we never see them.</li>
+    <li>Apple — Apple performs the sign-in and passes us your email address, which is Apple's private relay address if you chose "Hide My Email". Apple's own privacy policy governs that step. If you allow notifications, Apple's push service also delivers our data-usage alerts to your device: it receives the device token and the alert itself (which eSIM is running low). If you turn on snap to roads in the trip calendar, Apple Maps receives a few points of your trail straight from your iPhone (and, to name places on the pixel map, its latest point); we never see them. If you use the weather page, Apple's weather service receives the coordinates of the places the weather page shows (your approximate location only after you turn on "My location"), and Apple Maps receives the city names you search for and the location it is asked to name; we never see them.</li>
     <li>Anthropic — the AI service that performs the Pixroam keyboard's translations. When the keyboard translates, only that text and the language you chose are sent to Anthropic's API, and the translation is sent back. Nothing else about you goes with it: no email address, no order and no eSIM details. Anthropic processes it under its commercial terms, which do not allow it to train its models on that content.</li>
     <li>Meta — Meta Platforms receives the app and purchase events described above through its SDK, so we can measure our ads on Facebook and Instagram, and your device's advertising identifier only if you allowed tracking. Meta's own privacy policy governs how it processes that data.</li>
   </ul>
